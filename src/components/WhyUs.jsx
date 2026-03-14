@@ -5,7 +5,6 @@ function Card({ card, isActive, onHover, onLeave }) {
   return (
     <article
       id={card.id}
-      data-aos="fade-up"
       onMouseEnter={onHover}
       onMouseLeave={onLeave}
       className={`
@@ -57,7 +56,7 @@ export default function WhyUs() {
   return (
     <section id="whyus" className="py-24 bg-white">
       <div className=" mx-auto px-6 md:px-16">
-        <div 
+        <div
           data-aos="fade-up"
           className="flex items-start justify-between gap-16 mb-16
                         flex-col md:flex-row">
@@ -77,13 +76,15 @@ export default function WhyUs() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {CARDS.map((card, idx) => (
-            <Card
-              key={card.id}
-              card={card}
-              isActive={getActive(idx)}
-              onHover={() => setHovered(idx)}
-              onLeave={() => setHovered(null)}
-            />
+            <div key={card.id}>
+              <Card
+                card={card}
+                isActive={getActive(idx)}
+                onHover={() => setHovered(idx)}
+                onLeave={() => setHovered(null)}
+              />
+            </div>
+
           ))}
         </div>
       </div>

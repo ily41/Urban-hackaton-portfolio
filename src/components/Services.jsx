@@ -30,7 +30,7 @@ export default function Services() {
     <section id="services" className="py-24 bg-white">
       <div className="px-6 md:px-16 mx-auto">
         {/* Header Section */}
-        <div 
+        <div
           data-aos="fade-up"
           className="flex flex-col md:flex-row justify-between items-start mb-16 gap-8">
           <h2 className="text-[28px] md:text-[36px] font-bold text-[#2F2F2F]">Xidmətlərimiz</h2>
@@ -45,9 +45,8 @@ export default function Services() {
             <div
               key={idx}
               data-aos="fade-up"
-              className={`p-10 md:p-12 rounded-[24px] border border-gray-100 shadow-[0_15px_50px_rgba(0,0,0,0.03)] hover:shadow-[0_25px_70px_rgba(0,0,0,0.06)] transition-all duration-500 min-h-[240px] md:h-[280px] flex flex-col justify-center ${
-                item.highlight ? 'bg-gradient-to-br from-[#FFFBF8] to-white' : 'bg-white'
-              }`}
+              className={`p-10 md:p-12 rounded-[24px] border border-gray-100 shadow-[0_15px_50px_rgba(0,0,0,0.03)] hover:shadow-[0_25px_70px_rgba(0,0,0,0.06)] transition-all duration-500 min-h-[240px] md:h-[280px] flex flex-col justify-center ${item.highlight ? 'bg-gradient-to-br from-[#FFFBF8] to-white' : 'bg-white'
+                }`}
             >
               <h3 className="text-[22px] md:text-[24px] font-bold text-[#2F2F2F] mb-4">{item.title}</h3>
               <p className="text-[15px] md:text-[16px] leading-[1.6] text-gray-400 max-w-[340px]">
